@@ -30,6 +30,8 @@ export const TITLES: Record<string, string> = {
   'tern-electric-bikes-for-sale-australia': "Tern Electric Bikes for Sale in Australia",
   'electric-bikes-near-me-buy-online-australia': "Electric Bikes Near Me? Buy Online, Free Delivery",
   'electric-bikes-for-sale-adelaide': "Electric Bikes for Sale in Adelaide, Free Delivery",
+  'electric-bikes-for-sale-melbourne': "Electric Bikes for Sale in Melbourne, Free Delivery",
+  'electric-bikes-for-sale-brisbane': "Electric Bikes for Sale in Brisbane, Free Delivery",
 };
 
 /** Buying guides linked from shop pages and the homepage, keyed by shop URL slug. Slugs must exist in BLOG_POSTS (checked by the build). */
@@ -38,7 +40,7 @@ const BY_SHOP: Record<string, string[]> = {
   'fat-tyre-electric-bikes': ['fat-tyre-electric-bikes-guide', 'best-electric-bike-australia-2026'],
   'step-through-electric-bikes': ['step-through-electric-bike-guide', 'electric-bikes-for-seniors-australia', 'best-electric-commuter-bikes-australia'],
   'electric-mountain-bikes': ['electric-mountain-bike-buying-guide', 'bosch-electric-bikes-for-sale-australia', 'best-electric-bikes-for-hills-australia', 'best-e-bike-brands-australia'],
-  'electric-commuter-bikes': ['best-electric-commuter-bikes-australia', 'electric-bikes-for-sale-adelaide', 'kalkhoff-electric-bikes-for-sale-australia', 'commuting-by-ebike-guide', 'step-through-electric-bike-guide'],
+  'electric-commuter-bikes': ['best-electric-commuter-bikes-australia', 'electric-bikes-for-sale-adelaide', 'electric-bikes-for-sale-melbourne', 'electric-bikes-for-sale-brisbane', 'kalkhoff-electric-bikes-for-sale-australia', 'commuting-by-ebike-guide', 'step-through-electric-bike-guide'],
   'folding-electric-bikes': ['folding-electric-bike-buying-guide', 'best-lightweight-electric-bikes-australia', 'commuting-by-ebike-guide'],
   'electric-cargo-bikes': ['electric-cargo-bike-family-guide', 'tern-electric-bikes-for-sale-australia', 'best-electric-bikes-for-heavy-riders-australia', 'australian-ebike-laws-guide-2026'],
   'electric-trikes': ['electric-trike-for-adults-guide', 'electric-bikes-for-seniors-australia'],
