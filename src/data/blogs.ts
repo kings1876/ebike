@@ -15,6 +15,7 @@ import { BATCH_13 } from './blog-batch-13';
 import { BATCH_14 } from './blog-batch-14';
 import { BATCH_15 } from './blog-batch-15';
 import { BATCH_16 } from './blog-batch-16';
+import { BATCH_17 } from './blog-batch-17';
 
 /**
  * Post bodies are arrays of blocks:
@@ -415,4 +416,4 @@ const CORE_POSTS: BlogPost[] = [
   },
 ];
 
-export const BLOG_POSTS: BlogPost[] = [...CORE_POSTS, ...BATCH_1, ...BATCH_2, ...BATCH_3, ...BATCH_4, ...BATCH_5, ...BATCH_6, ...BATCH_7, ...BATCH_8, ...BATCH_9, ...BATCH_10, ...BATCH_11, ...BATCH_12, ...BATCH_13, ...BATCH_14, ...BATCH_15, ...BATCH_16];
+export const BLOG_POSTS: BlogPost[] = [...CORE_POSTS, ...BATCH_1, ...BATCH_2, ...BATCH_3, ...BATCH_4, ...BATCH_5, ...BATCH_6, ...BATCH_7, ...BATCH_8, ...BATCH_9, ...BATCH_10, ...BATCH_11, ...BATCH_12, ...BATCH_13, ...BATCH_14, ...BATCH_15, ...BATCH_16, ...BATCH_17];
