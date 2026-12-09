@@ -71,7 +71,7 @@ export const BATCH_6: BlogPost[] = [
       `- [ET-Cycle F720](/product/et-cycle-f720) at $1,999, a compact fat-tyre e-bike.`,
       `- [TREK FX+ 2](/product/trek-fx-2) at $2,499, a lightweight city bike with built-in lights, a rack and mudguards.`,
       `Add a [Trek Solstice Mips helmet](/product/trek-solstice-mips-bike-helmet) at $99.99 and an [OnGuard Pitbull eBike U-Lock](/product/onguard-ebike-8003e-pitbull-std-u-lock) at $76.99, and you are ready to ride from day one.`,
-      `Searching for a shop near you? Read why more riders now [buy electric bikes online instead of visiting a shop](/blog/electric-bikes-near-me-buy-online-australia), or see our city guide to [electric bikes for sale in Adelaide](/blog/electric-bikes-for-sale-adelaide).`,
+      `Searching for a shop near you? Read why more riders now [buy electric bikes online instead of visiting a shop](/blog/electric-bikes-near-me-buy-online-australia), or see our city guide to [electric bikes for sale in Adelaide](/blog/electric-bikes-for-sale-adelaide). Still working out a budget? Our guide to [how much an electric bike costs in Australia](/blog/how-much-does-an-electric-bike-cost-australia) shows what each price band buys.`,
       `## Frequently asked questions`,
       `**Is it safe to buy an electric bike online?** Yes, when the seller offers clear pricing, a written warranty, tracked delivery and a fair return window. Check all four before you pay.`,
       `**Do I need a licence or registration?** A compliant 250W pedal-assist e-bike does not need a motorcycle licence, registration or CTP insurance in most of Australia, but state rules differ on age and where you can ride, so check your state authority.`,

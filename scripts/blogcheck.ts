@@ -44,7 +44,7 @@ for (const b of BLOG_POSTS) {
     }
     if (!b.heroProductId) issues.push('no hero image');
     if (new Set(imgs.map((i) => i.src)).size !== imgs.length) issues.push('duplicate inline image');
-  } else if (b.slug.match(/^(kalkhoff-electric|best-electric-bikes-under-5000|bosch-electric|best-lightweight|best-electric-bikes-for-heavy|tern-electric|electric-bikes-near-me|electric-bikes-for-sale-adelaide|electric-bikes-for-sale-melbourne|electric-bikes-for-sale-brisbane|electric-bikes-for-sale-perth|electric-bikes-for-sale-sydney|electric-bikes-for-sale-gold-coast|electric-bikes-for-sale-canberra|electric-bikes-for-sale-sunshine-coast)/)) issues.push('no inline images');
+  } else if (b.slug.match(/^(kalkhoff-electric|best-electric-bikes-under-5000|bosch-electric|best-lightweight|best-electric-bikes-for-heavy|tern-electric|electric-bikes-near-me|electric-bikes-for-sale-adelaide|electric-bikes-for-sale-melbourne|electric-bikes-for-sale-brisbane|electric-bikes-for-sale-perth|electric-bikes-for-sale-sydney|electric-bikes-for-sale-gold-coast|electric-bikes-for-sale-canberra|electric-bikes-for-sale-sunshine-coast|how-much-does-an-electric-bike-cost)/)) issues.push('no inline images');
   if (issues.length) bad++;
   console.log(b.slug.padEnd(42), String(words).padStart(5), 'h2', String(h2).padStart(2), 'links', String(links.length).padStart(2), 'title', m.title.length, 'desc', m.description.length, issues.length ? '  !! ' + issues.join('; ') : '  ok');
 }

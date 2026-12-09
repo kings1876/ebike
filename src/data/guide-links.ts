@@ -37,11 +37,12 @@ export const TITLES: Record<string, string> = {
   'electric-bikes-for-sale-gold-coast': "Electric Bikes for Sale on the Gold Coast",
   'electric-bikes-for-sale-canberra': "Electric Bikes for Sale in Canberra, Free Delivery",
   'electric-bikes-for-sale-sunshine-coast': "Electric Bikes for Sale on the Sunshine Coast",
+  'how-much-does-an-electric-bike-cost-australia': "How Much Does an Electric Bike Cost in Australia?",
 };
 
 /** Buying guides linked from shop pages and the homepage, keyed by shop URL slug. Slugs must exist in BLOG_POSTS (checked by the build). */
 const BY_SHOP: Record<string, string[]> = {
-  'cheap-electric-bikes': ['electric-bikes-near-me-buy-online-australia', 'best-electric-bikes-under-5000-australia', 'best-electric-bikes-under-3000-australia', 'cheap-electric-bikes-australia-guide', 'best-electric-bikes-for-beginners-australia'],
+  'cheap-electric-bikes': ['how-much-does-an-electric-bike-cost-australia', 'electric-bikes-near-me-buy-online-australia', 'best-electric-bikes-under-5000-australia', 'best-electric-bikes-under-3000-australia', 'cheap-electric-bikes-australia-guide', 'best-electric-bikes-for-beginners-australia'],
   'fat-tyre-electric-bikes': ['fat-tyre-electric-bikes-guide', 'best-electric-bike-australia-2026'],
   'step-through-electric-bikes': ['step-through-electric-bike-guide', 'electric-bikes-for-seniors-australia', 'best-electric-commuter-bikes-australia'],
   'electric-mountain-bikes': ['electric-mountain-bike-buying-guide', 'bosch-electric-bikes-for-sale-australia', 'best-electric-bikes-for-hills-australia', 'best-e-bike-brands-australia'],
