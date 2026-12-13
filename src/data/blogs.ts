@@ -18,6 +18,7 @@ import { BATCH_16 } from './blog-batch-16';
 import { BATCH_17 } from './blog-batch-17';
 import { BATCH_18 } from './blog-batch-18';
 import { BATCH_19 } from './blog-batch-19';
+import { BATCH_20 } from './blog-batch-20';
 
 /**
  * Post bodies are arrays of blocks:
@@ -100,6 +101,7 @@ const CORE_POSTS: BlogPost[] = [
       'Start with where you will ride most. If the answer is the road, pick a commuter or step-through. If it is trails, pick an eMTB. If space is the problem, pick a folder. Then set a budget, compare battery capacity and read the warranty terms. If you are unsure, [ask our team](/contact) what you will use it for and we will point you to a few bikes.',
       'Ready to order? Read our step-by-step guide to [buying an electric bike online](/blog/buy-electric-bike-online-australia), or see [electric road bikes for sale](/blog/electric-road-bikes-for-sale-australia) if you want a fast, light drop-bar bike.',
       `Want the shortlist? See the [best value electric bikes under $3,000](/blog/best-electric-bikes-under-3000-australia), the [best electric commuter bikes](/blog/best-electric-commuter-bikes-australia) and the [best step-through electric bikes](/blog/step-through-electric-bike-guide).`,
+      `Want a lower price? See the [electric bikes on sale in Australia](/blog/electric-bikes-on-sale-australia), or work out your budget with our guide to [how much an electric bike costs](/blog/how-much-does-an-electric-bike-cost-australia).`,
     ],
   },
   {
@@ -217,6 +219,7 @@ const CORE_POSTS: BlogPost[] = [
       'In your banking app choose to pay a PayID or use the Osko option, then enter the PayID or account details from our email. Check that the name that appears matches the name in the email, enter the amount, add your order reference as the description and send it. Because Osko is a real-time service, the payment usually arrives straight away.',
       '## Paying with crypto in detail',
       'Choose the coin and network listed in your payment email and copy the wallet address using the copy button on the payment page, rather than typing it. Check the first and last characters of the address and the network before you send. The sender pays any network fee, so allow for it on top of the amount due. After you send, keep the transaction ID, because it lets us confirm the payment on the blockchain. If you are new to crypto, send a small test amount only if our email says it is acceptable, or ask us first at sales@ebikesale.com.au.',
+      `Looking for a discount? Our guide to [electric bikes on sale in Australia](/blog/electric-bikes-on-sale-australia) lists the biggest current price drops, and if the rider is a teenager, see our [best electric bikes for teens](/blog/best-electric-bikes-for-teenagers-australia).`,
       '## Frequently asked questions',
       '**Can I pay by card?** At the moment checkout offers bank transfer, Osko and crypto, and the 10% discount applies to all three.',
       '**Are your prices GST inclusive?** Prices on the site are shown including GST.',
@@ -418,4 +421,4 @@ const CORE_POSTS: BlogPost[] = [
   },
 ];
 
-export const BLOG_POSTS: BlogPost[] = [...CORE_POSTS, ...BATCH_1, ...BATCH_2, ...BATCH_3, ...BATCH_4, ...BATCH_5, ...BATCH_6, ...BATCH_7, ...BATCH_8, ...BATCH_9, ...BATCH_10, ...BATCH_11, ...BATCH_12, ...BATCH_13, ...BATCH_14, ...BATCH_15, ...BATCH_16, ...BATCH_17, ...BATCH_18, ...BATCH_19];
+export const BLOG_POSTS: BlogPost[] = [...CORE_POSTS, ...BATCH_1, ...BATCH_2, ...BATCH_3, ...BATCH_4, ...BATCH_5, ...BATCH_6, ...BATCH_7, ...BATCH_8, ...BATCH_9, ...BATCH_10, ...BATCH_11, ...BATCH_12, ...BATCH_13, ...BATCH_14, ...BATCH_15, ...BATCH_16, ...BATCH_17, ...BATCH_18, ...BATCH_19, ...BATCH_20];

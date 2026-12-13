@@ -38,17 +38,20 @@ export const TITLES: Record<string, string> = {
   'electric-bikes-for-sale-canberra': "Electric Bikes for Sale in Canberra, Free Delivery",
   'electric-bikes-for-sale-sunshine-coast': "Electric Bikes for Sale on the Sunshine Coast",
   'how-much-does-an-electric-bike-cost-australia': "How Much Does an Electric Bike Cost in Australia?",
+  'electric-bikes-on-sale-australia': "Electric Bikes on Sale in Australia: Current Deals",
+  'best-electric-bikes-for-teenagers-australia': "Best Electric Bikes for Teens in Australia",
 };
 
 /** Buying guides linked from shop pages and the homepage, keyed by shop URL slug. Slugs must exist in BLOG_POSTS (checked by the build). */
 const BY_SHOP: Record<string, string[]> = {
-  'cheap-electric-bikes': ['how-much-does-an-electric-bike-cost-australia', 'electric-bikes-near-me-buy-online-australia', 'best-electric-bikes-under-5000-australia', 'best-electric-bikes-under-3000-australia', 'cheap-electric-bikes-australia-guide', 'best-electric-bikes-for-beginners-australia'],
+  'cheap-electric-bikes': ['electric-bikes-on-sale-australia', 'how-much-does-an-electric-bike-cost-australia', 'electric-bikes-near-me-buy-online-australia', 'best-electric-bikes-under-5000-australia', 'best-electric-bikes-under-3000-australia', 'cheap-electric-bikes-australia-guide', 'best-electric-bikes-for-beginners-australia'],
   'fat-tyre-electric-bikes': ['fat-tyre-electric-bikes-guide', 'best-electric-bike-australia-2026'],
   'step-through-electric-bikes': ['step-through-electric-bike-guide', 'electric-bikes-for-seniors-australia', 'best-electric-commuter-bikes-australia'],
   'electric-mountain-bikes': ['electric-mountain-bike-buying-guide', 'bosch-electric-bikes-for-sale-australia', 'best-electric-bikes-for-hills-australia', 'best-e-bike-brands-australia'],
   'electric-commuter-bikes': ['best-electric-commuter-bikes-australia', 'electric-bikes-for-sale-adelaide', 'electric-bikes-for-sale-melbourne', 'electric-bikes-for-sale-brisbane', 'electric-bikes-for-sale-perth', 'electric-bikes-for-sale-sydney', 'electric-bikes-for-sale-gold-coast', 'electric-bikes-for-sale-canberra', 'electric-bikes-for-sale-sunshine-coast', 'kalkhoff-electric-bikes-for-sale-australia', 'commuting-by-ebike-guide', 'step-through-electric-bike-guide'],
   'folding-electric-bikes': ['folding-electric-bike-buying-guide', 'best-lightweight-electric-bikes-australia', 'commuting-by-ebike-guide'],
   'electric-cargo-bikes': ['electric-cargo-bike-family-guide', 'tern-electric-bikes-for-sale-australia', 'best-electric-bikes-for-heavy-riders-australia', 'australian-ebike-laws-guide-2026'],
+  'kids-electric-bikes': ['best-electric-bikes-for-teenagers-australia', 'best-electric-bikes-for-beginners-australia'],
   'electric-trikes': ['electric-trike-for-adults-guide', 'electric-bikes-for-seniors-australia'],
   'electric-road-bikes': ['electric-road-bikes-for-sale-australia', 'best-lightweight-electric-bikes-australia', 'best-e-bike-brands-australia'],
   'ebike-batteries-chargers': ['ebike-battery-guide-volts-amps-watt-hours', 'battery-care-tips-australian-climate'],

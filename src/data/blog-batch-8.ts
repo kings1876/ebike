@@ -115,6 +115,7 @@ export const BATCH_8: BlogPost[] = [
       `Short on space? The [NCM Paris folding e-bike](/product/ncm-paris-std-volcano-black) stores easily in a small flat, a car boot or a cupboard. See more in our [folding electric bikes](/shop/folding-electric-bikes) collection.`,
       `## How much should a beginner spend?`,
       `Most beginners are well served by a bike between $1,500 and $2,900. Below that you may be giving up battery size or build quality, and above it you are paying for performance you may not need yet. Our [cheap electric bikes](/shop/cheap-electric-bikes) page lists every bike under $2,000, and our [best electric bikes under $3,000](/blog/best-electric-bikes-under-3000-australia) guide compares the top picks.`,
+      `Buying for a younger rider? Read our guide to the [best electric bikes for teens](/blog/best-electric-bikes-for-teenagers-australia), and if price matters most, see the [electric bikes on sale](/blog/electric-bikes-on-sale-australia) right now.`,
       `## Getting the right size`,
       `A bike that is the wrong size is the most common beginner mistake. Check the sizing chart on the product page, measure your height and inside leg, and use our [size and fit guide](/blog/how-to-choose-ebike-size-and-fit). If you are between sizes, ask us before you order.`,
       `## Your first week on an e-bike`,
