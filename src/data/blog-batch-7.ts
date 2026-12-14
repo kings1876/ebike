@@ -36,7 +36,7 @@ export const BATCH_7: BlogPost[] = [
       `## Trek road and gravel e-bikes`,
       `The [Domane+ AL 5](/product/domane-al-5) at $4,999 is a lightweight alloy e-road bike with a natural-feeling HyDrive hub motor and a 250Wh battery, while the [Domane+ SLR 7](/product/domane-slr-7) at $11,499 is a carbon flagship with a TQ drive system and Shimano Ultegra Di2. If you ride fast on sealed roads, read our guide to [electric road bikes for sale in Australia](/blog/electric-road-bikes-for-sale-australia).`,
       `## Trek cargo e-bike for families`,
-      `The [TREK Fetch+ 2](/product/trek-fetch-2) at $8,499 is a compact cargo e-bike built around a Bosch Performance Line system. It can carry up to 80 kg, which makes school runs and shopping trips easy, and it can be configured as your family changes. See our [electric cargo bike guide](/blog/electric-cargo-bike-family-guide) for more.`,
+      `The [TREK Fetch+ 2](/product/trek-fetch-2) at $8,499 is a compact cargo e-bike built around a Bosch Performance Line system. It can carry up to 80 kg, which makes school runs and shopping trips easy, and it can be configured as your family changes. Our guide to the [best cargo ebike options in Australia](/blog/electric-cargo-bike-family-guide) compares it with other family ebike choices.`,
       `## Which Trek is right for you?`,
       `- **Short city rides and errands:** FX+ 2 or Verve+.`,
       `- **Longer commutes or hills:** Allant+ 7 with its bigger battery and stronger motor.`,

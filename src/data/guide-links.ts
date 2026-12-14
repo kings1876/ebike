@@ -14,7 +14,7 @@ export const TITLES: Record<string, string> = {
   'commuting-by-ebike-guide': "Commuting by E-Bike: How to Start, Plan and Save",
   'folding-electric-bike-buying-guide': "Best Folding Electric Bikes in Australia (Buyer's Guide)",
   'electric-cargo-bike-family-guide': "Electric Cargo Bikes Australia: Best Picks and Family Guide",
-  'australian-ebike-laws-guide-2026': "Australian E-Bike Laws 2026: Power, Age and What's Legal",
+  'australian-ebike-laws-guide-2026': "E-Bike Laws in Australia 2026: Is Your Bike Legal?",
   'electric-trike-for-adults-guide': "Electric Trikes for Adults: Is a 3-Wheel E-Bike for You?",
   'electric-road-bikes-for-sale-australia': "Electric Road Bikes for Sale in Australia",
   'ebike-battery-guide-volts-amps-watt-hours': "E-Bike Battery Guide: Volts, Amp Hours and Watt Hours",

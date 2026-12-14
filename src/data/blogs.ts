@@ -106,7 +106,7 @@ const CORE_POSTS: BlogPost[] = [
   },
   {
     id: 'australian-ebike-laws-guide-2026',
-    title: "Australian E-Bike Laws 2026: Power, Age and What's Legal",
+    title: "E-Bike Laws in Australia 2026: Is Your Bike Legal?",
     slug: 'australian-ebike-laws-guide-2026',
     date: '10 October 2026',
     updated: '25 October 2026',
@@ -114,7 +114,7 @@ const CORE_POSTS: BlogPost[] = [
     category: 'Guides & Regulations',
     author: 'E Bikes for Sale',
     heroProductId: 'trek-allant-7-lowstep',
-    excerpt: 'The national e-bike standard is 250W and 25 km/h, but state rules on power, age and licences are changing. A plain-English guide to what is legal in 2026.',
+    excerpt: 'Is your e-bike legal? See the 250W and 25 km/h standard, state rules on power, age and licences for 2026, and what 500W and 750W bikes mean.',
     content: [
       'E-bike rules in Australia are changing quickly. The national standard is clear, but states set their own rules on power limits, riding age and where you can ride, and several of those rules changed in 2025 and 2026. This guide explains the basics and the main differences. It is general information, not legal advice, so always check your state transport authority before you buy or ride.',
       '## The national standard: EN 15194',
