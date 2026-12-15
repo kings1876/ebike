@@ -61,6 +61,7 @@ export const BATCH_11: BlogPost[] = [
       `Every commuter e-bike ships free across Australia with tracked, insured freight. Metro areas usually take 2 to 5 business days and regional areas 4 to 9, as listed on our [shipping page](/shipping). Each bike carries a 2-year warranty on the frame, motor and controller, with 18 months on the battery, and you have 30 days from delivery to ask for an exchange or refund under our [refund policy](/refund).`,
       `## Save 10% on your order`,
       `Choose bank transfer, Osko or crypto at checkout and 10% comes off your entire order automatically, with no coupon code. On a $2,599 Kalkhoff Image that saves about $260. Our [payment guide](/blog/how-to-save-10-percent-crypto-osko) explains each option.`,
+      `Still choosing between styles? Our guide to [electric bikes for adults](/blog/electric-bikes-for-adults-australia) compares commuter, folding, cargo and trail bikes side by side.`,
       `## Frequently asked questions`,
       `**How far should my commute be for an e-bike?** Most riders find 5 to 25 km each way comfortable. Longer is possible with a bigger battery.`,
       `**Will I arrive sweaty?** Much less than on a normal bike, because you can choose how much assistance you use.`,

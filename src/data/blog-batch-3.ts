@@ -90,6 +90,7 @@ export const BATCH_3: BlogPost[] = [
       `A good helmet, lock, bell and lights are essential. A rear rack and bag or panniers carry your gear, and a kickstand makes parking easy. Browse [ebike parts and accessories](/shop/ebike-parts-accessories), including racks from Topeak and Trek Electra, locks from Kryptonite and OnGuard and helmets from Trek and Bontrager.`,
       `## Looking after your step through bike`,
       `Keep the chain clean and lightly lubricated, check tyre pressure weekly and have your brakes checked regularly. Charge the battery indoors and keep it out of heat: see our [battery care guide](/blog/battery-care-tips-australian-climate).`,
+      `Shopping for yourself or a partner? See our guide to the [best electric bikes for women](/blog/best-electric-bikes-for-women-australia), which covers small frame sizes and light bikes, or our guide to [electric bikes for adults](/blog/electric-bikes-for-adults-australia) for every bike type.`,
       `## Frequently asked questions`,
       `**Are step through e-bikes only for women?** No. Step through frames suit everyone who values easy access, and many men choose them for commuting and comfort.`,
       `**Can a step through bike carry a child seat?** Many can. Check the rated load and seat compatibility on the product page.`,
