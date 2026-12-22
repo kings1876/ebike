@@ -195,6 +195,7 @@ export const BATCH_2: BlogPost[] = [
       `Trikes work hard, so look after the basics. Check tyre pressure regularly, keep the chain clean and check the brakes before every ride. Look after the battery by charging it indoors and keeping it out of the sun: see our [battery care guide](/blog/battery-care-tips-australian-climate).`,
       `## Trike or e-bike?`,
       `If you are confident on two wheels and want a lighter, more nimble bike, an [electric commuter bike](/shop/electric-commuter-bikes) or a [step through electric bike](/shop/step-through-electric-bikes) may suit you better. If stability, easy mounting and cargo matter most, choose a trike. If you are carrying children as well as shopping, see [electric cargo bikes](/shop/electric-cargo-bikes).`,
+      `Ready to compare models and prices? See our guide to [three wheel electric bikes for sale in Australia](/blog/three-wheel-electric-bikes-for-sale-australia), which lists every trike we sell.`,
       `## Frequently asked questions`,
       `**Is an electric trike easy to ride?** Most people find them easy, but they handle differently from a bike, so practise before you ride in traffic.`,
       `**How far can an electric trike go?** It depends on battery size, assist level, load and terrain. Compare capacity in Wh on each product page.`,
