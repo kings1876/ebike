@@ -134,6 +134,7 @@ export const BATCH_4: BlogPost[] = [
       `Lithium-ion batteries are classed as dangerous goods for air travel, and airlines set strict limits and rules. Always check with your airline well before you fly, and never pack a battery in checked luggage unless the rules allow it. For road trips, carry the battery inside the car rather than leaving it in a hot boot.`,
       `## Recycling and disposal`,
       `Never put a lithium-ion battery in a household bin or recycling bin, because damaged cells can start fires in trucks and waste facilities. Take old batteries to a drop-off point, such as those in the national B-cycle scheme.`,
+      `Ready to replace a worn battery or lost charger? See our [e-bike battery replacement and chargers guide](/blog/ebike-battery-replacement-chargers-australia).`,
       `## Frequently asked questions`,
       `**Can I use a higher-capacity battery on my bike?** Only if it is compatible with your system and approved by the maker. Check with the manufacturer or ask our team.`,
       `**Can I buy a cheaper aftermarket battery?** Unapproved batteries may not fit, may not communicate with the bike and can be unsafe. We recommend approved batteries.`,

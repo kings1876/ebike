@@ -64,6 +64,7 @@ export const BlogPostPage: React.FC = () => {
   const hero = post.heroProductId ? PRODUCTS.find((p) => p.id === post.heroProductId) : undefined;
   const blocks = toBlocks(post.content);
   const picks = (post.picks ?? []).map((id) => PRODUCTS.find((p) => p.id === id)).filter((p): p is NonNullable<typeof p> => !!p);
+  const partsOnly = picks.every((p) => p.category === 'Parts & Accessories');
 
   return (
     <article className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-14">
@@ -139,8 +140,8 @@ export const BlogPostPage: React.FC = () => {
 
       {picks.length > 0 && (
         <section aria-labelledby="picks-heading" className="mt-12">
-          <h2 id="picks-heading" className="text-xl sm:text-2xl font-bold text-slate-900">Order the bikes from this guide</h2>
-          <p className="text-sm text-slate-600 mt-1">Add a bike to your order in one click. Free delivery across Australia, a 2-year warranty and 10% off when you pay by bank transfer, Osko or crypto.</p>
+          <h2 id="picks-heading" className="text-xl sm:text-2xl font-bold text-slate-900">{partsOnly ? 'Order the parts from this guide' : 'Order the bikes from this guide'}</h2>
+          <p className="text-sm text-slate-600 mt-1">{partsOnly ? 'Add a part to your order in one click. Check it matches your system first, and get 10% off when you pay by bank transfer, Osko or crypto.' : 'Add a bike to your order in one click. Free delivery across Australia, a 2-year warranty and 10% off when you pay by bank transfer, Osko or crypto.'}</p>
           <div className="mt-6 grid grid-cols-1 sm:grid-cols-2 gap-6">
             {picks.map((p) => <ProductCard key={p.id} product={p} />)}
           </div>
