@@ -166,6 +166,7 @@ export const BATCH_3: BlogPost[] = [
       `6. **Weight.** eMTBs are heavy, so lighter frames improve handling.`,
       `7. **Tyres.** Choose tyres that match your trails.`,
       `8. **Legality.** Pedal-assist bikes built to the EN 15194 standard are the road-legal norm. Trail access rules vary by land manager. See our [laws guide](/blog/australian-ebike-laws-guide-2026).`,
+      `On a tighter budget, our [best electric mountain bike under $3,000](/blog/best-electric-bikes-under-3000-australia) picks compare the hardtails below that price.`,
       `## Hardtail eMTBs in our range`,
       `All prices are listed prices at the time of writing:`,
       `- [NCM Prague](/product/ncm-prague-1) at $1,299 and [NCM M3](/product/ncm-moscow-m3) at $1,799: affordable entry-level trail bikes.`,

@@ -24,7 +24,7 @@ export const BATCH_6: BlogPost[] = [
       `- **Limited storage or mixed transport:** a folding frame fits in a unit, a car boot or a train carriage. See [folding electric bikes](/shop/folding-electric-bikes).`,
       `- **Trails and bush tracks:** a suspension frame and strong brakes matter most. See [electric mountain bikes](/shop/electric-mountain-bikes).`,
       `- **Fast fitness rides:** a lightweight drop-bar bike suits long distances. See [electric road and gravel bikes](/shop/electric-road-bikes).`,
-      `- **Carrying kids or shopping:** a long-tail frame carries real loads. See [electric cargo bikes](/shop/electric-cargo-bikes).`,
+      `- **Carrying kids or shopping:** a long-tail frame carries real loads. See [electric cargo bikes](/shop/electric-cargo-bikes) or read our [family electric bike guide](/blog/electric-cargo-bike-family-guide).`,
       `If you are still deciding, our [best electric bike guide](/blog/best-electric-bike-australia-2026) sets out picks by rider type.`,
       `## Step 2: Set a realistic budget`,
       `Electric bike prices in Australia run from under $2,000 for solid entry-level commuters to well over $10,000 for premium carbon road and mountain bikes. For most people, the sweet spot for a reliable daily bike sits between about $1,500 and $3,500.`,

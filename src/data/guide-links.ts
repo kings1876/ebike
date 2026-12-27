@@ -4,7 +4,7 @@ export const TITLES: Record<string, string> = {
   'best-electric-cruiser-bikes-australia': "Best Electric Cruiser Bikes in Australia (2026)",
   'best-electric-bikes-under-3000-australia': "Best Value E-Bikes Under $3,000 in Australia",
   'cheap-electric-bikes-australia-guide': "Cheap Electric Bikes in Australia: What You Get Under $2,000",
-  'best-electric-bikes-for-beginners-australia': "Best Electric Bikes for Beginners in Australia",
+  'best-electric-bikes-for-beginners-australia': "Best Buy Electric Bikes for Beginners in Australia",
   'fat-tyre-electric-bikes-guide': "Fat Tyre Electric Bikes in Australia: The Complete Guide",
   'best-electric-bike-australia-2026': "Best Electric Bike in Australia 2026: Picks by Rider Type",
   'step-through-electric-bike-guide': "Best Step-Through Electric Bikes in Australia: Guide",

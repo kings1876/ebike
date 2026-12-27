@@ -67,7 +67,7 @@ export const BATCH_19: BlogPost[] = [
       `Every bike has a 2-year warranty (18 months on the battery) and a 30-day home trial: if it does not suit you within 30 days of delivery you can return it to our Australian service centre for an exchange or refund, as long as it is clean, undamaged, in its original packaging and under 30 km on the odometer. Delivery is free across Australia, and each bike arrives about 90% pre-assembled.`,
       `## Frequently asked questions`,
       `**How much is an electric bike in Australia?** In our range prices run from $1,299 to $14,599, with a median of $3,999. Most riders spend between $2,000 and $5,000.`,
-      `**What is a good price for a first e-bike?** Between $1,500 and $3,000 buys a reliable first bike. See our [best electric bikes for beginners](/blog/best-electric-bikes-for-beginners-australia).`,
+      `**What is a good price for a first e-bike?** Between $1,500 and $3,000 buys a reliable first bike. See our [best buy electric bikes for beginners](/blog/best-electric-bikes-for-beginners-australia).`,
       `**How much does it cost to charge an e-bike?** A full charge of a 500Wh battery uses about half a kilowatt hour, which costs only a few cents to about 20 cents depending on your electricity rate.`,
       `**Can I get a free quote?** Yes. Use the form below or our [contact page](/contact) and we will send a free quote with a delivery estimate for your postcode.`,
       `## Order your electric bike today`,
