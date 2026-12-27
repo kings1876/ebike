@@ -209,6 +209,7 @@ export const BATCH_7: BlogPost[] = [
       `## Warranty, returns and payment`,
       `Every new bike carries a 2-year warranty on the frame, motor and controller, with 18 months on the battery. You have 30 days from delivery to ask for an exchange or refund under our [refund policy](/refund), so you can ride with confidence.`,
       `Pay by bank transfer, Osko or cryptocurrency and 10% comes off your whole order automatically. If you prefer to talk it through, [contact our team](/contact) and we will walk you through the order. Our [FAQ](/faq) answers common payment questions.`,
+      `Prefer comfort and style over speed? Compare the [best electric cruiser bikes](/blog/best-electric-cruiser-bikes-australia) we sell.`,
       `## Frequently asked questions`,
       `**Is an e-bike hard to learn?** Not if you have ridden before. Start in a quiet place on a low assist level and build up gradually.`,
       `**Can I ride an e-bike without the motor?** Yes. Pedal-assist e-bikes ride like normal bikes when the assist is off, although they are heavier.`,
