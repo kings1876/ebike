@@ -207,6 +207,7 @@ export const BATCH_3: BlogPost[] = [
       `## Accessories for trail riding`,
       `A good helmet, gloves, a pump and tools are the essentials. Browse [ebike parts and accessories](/shop/ebike-parts-accessories), including the [Bontrager Rally WaveCel Mountain Bike Helmet](/product/bontrager-rally-wavecel-mountain-bike-helmet) at $229.99 and pumps from BBB.`,
       `Shopping for a trail bike from one brand? See our [Focus electric bikes for sale](/blog/focus-electric-bikes-for-sale-australia) guide for current models and prices.`,
+      `For entry-level hardtails, see the Prague and Moscow models in our [NCM e-bike guide](/blog/ncm-electric-bikes-for-sale-australia).`,
       `## Frequently asked questions`,
       `**Can I ride an electric mountain bike on any trail?** No. Access rules vary by land manager and state, so check before you ride.`,
       `**How far can an eMTB go?** It depends on battery size, assist mode, terrain and rider weight. Compare capacity in Wh on each product page.`,

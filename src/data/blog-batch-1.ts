@@ -160,6 +160,7 @@ export const BATCH_1: BlogPost[] = [
       `Choose the frame size that matches your height, and adjust the saddle so your leg is almost fully extended at the bottom of the pedal stroke. Check tyre pressure, brake alignment and bolts before your first ride. If you are not confident setting up a bike, a local bike shop can check it quickly.`,
       `## Cheap does not mean disposable`,
       `A well-chosen, well-maintained budget e-bike can serve you for years. Treat it as you would a good regular bike: store it indoors, keep it clean and fix small problems early. If you outgrow it, the experience will tell you exactly what to look for in your next one. Compare options in our [buying guide](/blog/best-electric-bike-australia-2026).`,
+      `One budget range worth comparing is in our guide to [NCM electric bikes for sale](/blog/ncm-electric-bikes-for-sale-australia).`,
       `## Frequently asked questions`,
       `**Are cheap electric bikes safe?** They can be, provided the brakes and battery are good and the bike meets the standards for your state. Check the specification and buy from a seller that offers a warranty.`,
       `**Is it worth buying a cheap folding e-bike?** For occasional use, small spaces or a caravan, yes. For daily commuting over longer distances, a full-size bike is usually more comfortable. See [folding electric bikes](/shop/folding-electric-bikes).`,

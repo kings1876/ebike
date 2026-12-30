@@ -75,6 +75,7 @@ export const BATCH_8: BlogPost[] = [
       `For most riders, the XDS Advance 300 is the one to look at first if you want a mid-drive for hills, and the Catalyst if range and easy mounting matter more. Check sizes and the current price on each product page.`,
       `## How to find the best buy electric bikes at your budget`,
       `A good deal is not just the lowest price. Compare battery capacity in watt hours, motor brand, brake type, warranty and whether lights, mudguards and a rack are included. A $1,699 bike with a full accessory kit can cost less to own than a $1,499 bike where you add them later. Check current discounts in our [electric bikes on sale](/blog/electric-bikes-on-sale-australia) guide, and see [how much an electric bike costs in Australia](/blog/how-much-does-an-electric-bike-cost-australia) for typical price ranges by type. If this is your first e-bike, compare the [best buy electric bikes for beginners](/blog/best-electric-bikes-for-beginners-australia).`,
+      `Several [long range e-bikes](/blog/best-long-range-electric-bikes-australia) with 840Wh to 960Wh batteries also sit under $3,000.`,
       `## Frequently asked questions`,
       `**Are cheap e-bikes any good?** A well-chosen bike under $3,000 from a reliable range is a good daily rider. Check the battery capacity, brakes and warranty rather than judging by price alone.`,
       `**Is it better to spend more?** If you ride hills every day or carry loads, a stronger mid-drive bike pays off. Otherwise a bike in this price range is plenty.`,

@@ -1,5 +1,7 @@
 /** Blog titles by slug (static so the home and shop bundles do not pull in blog content). Checked against BLOG_POSTS by scripts/blogcheck.ts. */
 export const TITLES: Record<string, string> = {
+  'ncm-electric-bikes-for-sale-australia': "NCM Electric Bikes for Sale in Australia",
+  'best-long-range-electric-bikes-australia': "Best Long Range Electric Bikes in Australia",
   'focus-electric-bikes-for-sale-australia': "Focus Electric Bikes for Sale in Australia",
   'best-electric-cruiser-bikes-australia': "Best Electric Cruiser Bikes in Australia (2026)",
   'best-electric-bikes-under-3000-australia': "Best Value E-Bikes Under $3,000 in Australia",
@@ -52,19 +54,19 @@ export const TITLES: Record<string, string> = {
 
 /** Buying guides linked from shop pages and the homepage, keyed by shop URL slug. Slugs must exist in BLOG_POSTS (checked by the build). */
 const BY_SHOP: Record<string, string[]> = {
-  'cheap-electric-bikes': ['electric-bikes-on-sale-australia', 'how-much-does-an-electric-bike-cost-australia', 'electric-bikes-near-me-buy-online-australia', 'best-electric-bikes-under-5000-australia', 'best-electric-bikes-under-3000-australia', 'cheap-electric-bikes-australia-guide', 'best-electric-bikes-for-beginners-australia'],
+  'cheap-electric-bikes': ['electric-bikes-on-sale-australia', 'how-much-does-an-electric-bike-cost-australia', 'electric-bikes-near-me-buy-online-australia', 'best-electric-bikes-under-5000-australia', 'best-electric-bikes-under-3000-australia', 'cheap-electric-bikes-australia-guide', 'best-electric-bikes-for-beginners-australia', 'ncm-electric-bikes-for-sale-australia'],
   'fat-tyre-electric-bikes': ['fat-tyre-electric-bikes-guide', 'best-electric-cruiser-bikes-australia', 'best-electric-bike-australia-2026'],
   'step-through-electric-bikes': ['step-through-electric-bike-guide', 'best-electric-cruiser-bikes-australia', 'best-electric-bikes-for-women-australia', 'electric-bikes-for-seniors-australia', 'best-electric-commuter-bikes-australia'],
-  'electric-mountain-bikes': ['electric-mountain-bike-buying-guide', 'focus-electric-bikes-for-sale-australia', 'bosch-electric-bikes-for-sale-australia', 'best-electric-bikes-for-hills-australia', 'best-e-bike-brands-australia'],
-  'electric-commuter-bikes': ['best-electric-commuter-bikes-australia', 'electric-bikes-for-adults-australia', 'electric-bikes-for-sale-adelaide', 'electric-bikes-for-sale-melbourne', 'electric-bikes-for-sale-brisbane', 'electric-bikes-for-sale-perth', 'electric-bikes-for-sale-sydney', 'electric-bikes-for-sale-gold-coast', 'electric-bikes-for-sale-canberra', 'electric-bikes-for-sale-sunshine-coast', 'kalkhoff-electric-bikes-for-sale-australia', 'commuting-by-ebike-guide', 'step-through-electric-bike-guide'],
-  'folding-electric-bikes': ['folding-electric-bike-buying-guide', 'best-lightweight-electric-bikes-australia', 'commuting-by-ebike-guide'],
+  'electric-mountain-bikes': ['electric-mountain-bike-buying-guide', 'focus-electric-bikes-for-sale-australia', 'bosch-electric-bikes-for-sale-australia', 'best-electric-bikes-for-hills-australia', 'best-e-bike-brands-australia', 'ncm-electric-bikes-for-sale-australia'],
+  'electric-commuter-bikes': ['best-electric-commuter-bikes-australia', 'electric-bikes-for-adults-australia', 'electric-bikes-for-sale-adelaide', 'electric-bikes-for-sale-melbourne', 'electric-bikes-for-sale-brisbane', 'electric-bikes-for-sale-perth', 'electric-bikes-for-sale-sydney', 'electric-bikes-for-sale-gold-coast', 'electric-bikes-for-sale-canberra', 'electric-bikes-for-sale-sunshine-coast', 'kalkhoff-electric-bikes-for-sale-australia', 'commuting-by-ebike-guide', 'step-through-electric-bike-guide', 'ncm-electric-bikes-for-sale-australia', 'best-long-range-electric-bikes-australia'],
+  'folding-electric-bikes': ['folding-electric-bike-buying-guide', 'best-lightweight-electric-bikes-australia', 'commuting-by-ebike-guide', 'ncm-electric-bikes-for-sale-australia'],
   'electric-cargo-bikes': ['electric-cargo-bike-family-guide', 'best-electric-bikes-for-food-delivery-australia', 'tern-electric-bikes-for-sale-australia', 'best-electric-bikes-for-heavy-riders-australia', 'australian-ebike-laws-guide-2026'],
   'kids-electric-bikes': ['kids-electric-bikes-for-sale-australia', 'best-electric-bikes-for-teenagers-australia', 'best-electric-bikes-for-beginners-australia'],
   'electric-trikes': ['three-wheel-electric-bikes-for-sale-australia', 'electric-trike-for-adults-guide', 'electric-bikes-for-seniors-australia'],
   'electric-road-bikes': ['electric-road-bikes-for-sale-australia', 'best-lightweight-electric-bikes-australia', 'best-e-bike-brands-australia'],
   'ebike-batteries-chargers': ['ebike-battery-replacement-chargers-australia', 'ebike-battery-guide-volts-amps-watt-hours', 'battery-care-tips-australian-climate'],
   'trek-electric-bikes': ['trek-electric-bikes-for-sale-australia', 'best-e-bike-brands-australia'],
-  'smartmotion-electric-bikes': ['best-electric-bikes-under-5000-australia', 'best-e-bike-brands-australia', 'best-electric-bike-australia-2026'],
+  'smartmotion-electric-bikes': ['best-electric-bikes-under-5000-australia', 'best-e-bike-brands-australia', 'best-electric-bike-australia-2026', 'best-long-range-electric-bikes-australia'],
   'ebike-parts-accessories': ['essential-ebike-accessories', 'ebike-maintenance-checklist'],
 };
 

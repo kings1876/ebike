@@ -60,6 +60,7 @@ export const BATCH_4: BlogPost[] = [
       `Hills are the biggest drain on a battery, because you are lifting your weight and the bike\'s weight against gravity. A route with a lot of climbing can use two or three times the energy of a flat route of the same length. The good news is that descents let you coast, and some systems recover a little energy. If you ride hilly terrain, choose a bigger battery and a drive system with strong low-speed torque, and plan your assist levels so you do not run out before the last climb.`,
       `## Charging and how long it takes`,
       `Charging time depends on battery size and charger output. A larger battery or a lower-amp charger takes longer. Most riders charge overnight or at work. Use the charger supplied with your bike, charge indoors and unplug when full.`,
+      `If distance is your priority, compare our [long range electric bikes](/blog/best-long-range-electric-bikes-australia) by battery size and price.`,
       `## Frequently asked questions`,
       `**Is a bigger battery always better?** Not always. It gives more range, but it costs more and adds weight. Match capacity to your trips.`,
       `**Does the battery lose range over time?** Yes, slowly. Good care keeps it high for years.`,
