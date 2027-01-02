@@ -65,6 +65,7 @@ export const BATCH_1: BlogPost[] = [
       `## What happens when the battery runs flat?`,
       `An e-bike still rides like a normal bike without assistance, but it is heavier, so hills feel harder. Plan your range with a buffer, charge before long trips and keep the battery out of hot cars. Our [battery guide](/blog/ebike-battery-guide-volts-amps-watt-hours) and [battery care tips](/blog/battery-care-tips-australian-climate) explain how to look after it.`,
       `Shopping for a trail bike from one brand? See our [Focus electric bikes for sale](/blog/focus-electric-bikes-for-sale-australia) guide for current models and prices.`,
+      `One brand to compare is covered in our [SmartMotion electric bikes guide](/blog/smartmotion-electric-bikes-for-sale-australia).`,
       `## Frequently asked questions`,
       `**Which e-bike brand is the most reliable?** Reliability depends on the model and how it is looked after, but established brands with strong parts support tend to be the safest. Our range includes many of them, and every bike has a 2-year warranty.`,
       `**Are cheaper brands worth it?** For casual riding, yes. Check the motor, battery and brakes carefully, and make sure the bike meets the road rules for your state.`,

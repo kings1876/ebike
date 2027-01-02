@@ -64,6 +64,7 @@ export const BATCH_11: BlogPost[] = [
       `Still choosing between styles? Our guide to [electric bikes for adults](/blog/electric-bikes-for-adults-australia) compares commuter, folding, cargo and trail bikes side by side.`,
       `Riding for work? Our guide to the [best electric bikes for food delivery](/blog/best-electric-bikes-for-food-delivery-australia) covers range, battery size and running costs for delivery riders.`,
       `Riding a long way each day? See the [long range e-bikes](/blog/best-long-range-electric-bikes-australia) we would shortlist, or browse [NCM electric bikes](/blog/ncm-electric-bikes-for-sale-australia).`,
+      `Hilly commute? See our [mid drive e-bikes](/blog/best-mid-drive-electric-bikes-australia), or the [SmartMotion commuter range](/blog/smartmotion-electric-bikes-for-sale-australia).`,
       `## Frequently asked questions`,
       `**How far should my commute be for an e-bike?** Most riders find 5 to 25 km each way comfortable. Longer is possible with a bigger battery.`,
       `**Will I arrive sweaty?** Much less than on a normal bike, because you can choose how much assistance you use.`,

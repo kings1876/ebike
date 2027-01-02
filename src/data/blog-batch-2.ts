@@ -107,6 +107,7 @@ export const BATCH_2: BlogPost[] = [
       `If space and portability are your priorities, a folder wins. If you ride long distances most days and storage is not an issue, a full-size [electric commuter bike](/shop/electric-commuter-bikes) will usually be more comfortable and efficient. Our [comparison of mountain, commuter and folding e-bikes](/blog/mountain-vs-commuter-vs-folding-ebike) goes into more detail.`,
       `Weight matters for folders because you carry them. Our [best lightweight electric bikes](/blog/best-lightweight-electric-bikes-australia) guide lists the lightest folding e-bikes, from 14.5 kg, with their prices.`,
       `The Paris and London folders are covered with current prices in our [NCM electric bikes guide](/blog/ncm-electric-bikes-for-sale-australia).`,
+      `For a folder with a Panasonic motor, see the E-20 in our [SmartMotion e-bike guide](/blog/smartmotion-electric-bikes-for-sale-australia).`,
       `## Frequently asked questions`,
       `**How heavy is a folding electric bike?** Weight varies by model and is listed on each product page. Expect more than a folding regular bike because of the motor and battery.`,
       `**Can I take a folding e-bike on a plane?** Airlines have strict rules on lithium batteries, so check with your airline before you travel.`,

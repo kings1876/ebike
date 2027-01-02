@@ -227,6 +227,7 @@ export const BATCH_8: BlogPost[] = [
       `Every bike ships free across Australia with tracked, insured freight, and you have 30 days from delivery to ask for an exchange or refund under our [refund policy](/refund). Each bike has a 2-year warranty on the frame, motor and controller and 18 months on the battery. Delivery times are listed on our [shipping page](/shipping).`,
       `## Save 10% on your order`,
       `Pay by bank transfer, Osko or crypto and 10% comes off your entire order automatically. On a $4,999 Trek Allant+ 7 that saves about $500. Our [payment guide](/blog/how-to-save-10-percent-crypto-osko) explains how each option works.`,
+      `For a motor that uses the gears on climbs, compare [mid drive electric bikes](/blog/best-mid-drive-electric-bikes-australia) by price and torque.`,
       `## Frequently asked questions`,
       `**Is a 250W motor enough for hills?** Yes, if it has good torque. A 50 Nm mid-drive handles steep climbs well, and the national limit applies to continuous power, not torque.`,
       `**Mid-drive or hub motor?** A mid-drive is usually better for long, steep climbs. A good hub motor is a fine budget option.`,
